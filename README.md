@@ -3,7 +3,8 @@
 ## Grupo
 
 - _Bruno Kubudi Cardeman- 2312924
-- _Nome do integrante 2_ - matrícula
+- _Felipe Vanzin - 2411194
+- _Henrique Maia - 2421288
 
 ## O que a gente fez
 
