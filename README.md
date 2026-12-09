@@ -6,6 +6,8 @@
 - Felipe Vanzin - 2411194
 - Henrique Maia - 2421288
 
+-Nome do bot: PIKACHU
+
 ## O que a gente fez
 
 Nosso bot mistura três coisas que vimos na matéria: um agente lógico para descobrir onde estão os poços e teletransportes, busca para achar caminhos, e uma máquina de estados para decidir o que fazer em cada momento.
