@@ -2,9 +2,9 @@
 
 ## Grupo
 
-- _Bruno Kubudi Cardeman- 2312924
-- _Felipe Vanzin - 2411194
-- _Henrique Maia - 2421288
+- Bruno Kubudi Cardeman- 2312924
+- Felipe Vanzin - 2411194
+- Henrique Maia - 2421288
 
 ## O que a gente fez
 
